@@ -1,0 +1,1 @@
+{ Filter = { Bundles = ( "com.microsoft.msedge" ); Executables = ( "Edge" ); Mode = "Any"; }; }

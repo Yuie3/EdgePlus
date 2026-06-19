@@ -1,0 +1,9 @@
+Package: com.yuie3.edgeplus
+Name: EdgePlus
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Quality-of-life additions for older iOS Microsoft Edge. First feature: shows the recursive web-page (URL) count next to each folder in the favorites list. Folders themselves are not counted; pages are counted all the way down through nested folders.
+Author: Yuie3
+Maintainer: Yuie3
+Section: Tweaks
+Depends: ellekit
